@@ -1,0 +1,20 @@
+.grid { display: grid; gap: 2.5rem; grid-template-columns: 1fr; align-items: start; }
+.text p { color: var(--muted); line-height: 1.8; font-size: 1.05rem; margin: 0 0 1.1rem; }
+.sub { font-size: 1rem; text-transform: uppercase; letter-spacing: .15em; color: var(--blue-soft); margin: 2rem 0 1rem; font-weight: 600; }
+.langs { display: grid; gap: 1rem; }
+.langHead { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: .45rem; font-size: .95rem; }
+.langHead span { color: var(--muted); font-size: .85rem; }
+.bar { height: 8px !important; background: rgba(120, 160, 255, .12) !important; border-radius: 99px; overflow: hidden; }
+.bar :global(.p-progressbar-value) { background: linear-gradient(90deg, var(--blue), var(--blue-soft)) !important; box-shadow: 0 0 14px rgba(47, 123, 255, .8); border-radius: 99px; }
+.chips { display: flex; flex-wrap: wrap; gap: .6rem; }
+.chip { background: rgba(47, 123, 255, .12) !important; color: var(--white) !important; border: 1px solid var(--line); transition: border-color .25s, box-shadow .25s, transform .25s; }
+.chip:hover { border-color: var(--blue); box-shadow: 0 0 16px rgba(47, 123, 255, .45); transform: translateY(-2px); }
+.facts { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+.fact { padding: 1.4rem; display: flex; flex-direction: column; gap: .35rem; height: 100%; transition: border-color .3s, box-shadow .3s; }
+.fact:hover { border-color: var(--blue); box-shadow: 0 0 30px rgba(47, 123, 255, .3); }
+.icon { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: linear-gradient(135deg, var(--blue), #1a3f99); box-shadow: 0 0 20px rgba(47, 123, 255, .5); margin-bottom: .6rem; }
+.icon i { font-size: 1.25rem; color: #fff; }
+.label { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; }
+.value { font-size: 1.05rem; line-height: 1.35; }
+@media (min-width: 560px) { .facts { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 992px) { .grid { grid-template-columns: 1.1fr 1fr; gap: 3.5rem; } }

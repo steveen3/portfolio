@@ -1,0 +1,10 @@
+.footer { border-top: 1px solid var(--line); padding: 2rem 0; background: rgba(5, 7, 13, .7); }
+.inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.text { display: flex; flex-direction: column; gap: .3rem; color: var(--muted); font-size: .9rem; }
+.text b { color: var(--white); }
+.text small { color: var(--blue-soft); opacity: .8; }
+.top {
+  width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  color: var(--blue-soft); border: 1px solid var(--line); text-decoration: none; transition: all .3s;
+}
+.top:hover { background: var(--blue); color: #fff; transform: translateY(-3px); box-shadow: 0 10px 24px -8px rgba(47, 123, 255, .8); }
